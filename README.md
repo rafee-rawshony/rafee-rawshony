@@ -26,6 +26,21 @@ I turn ideas into real web products: design the interface, build the backend, an
 
 <br/>
 
+<h2 align="center">📊 My Current Stats</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rafee-rawshony&hide_border=true&background=0B0714&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8C829E" alt="GitHub contribution streak" />
+</p>
+
+<table align="center">
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rafee-rawshony&theme=tokyonight" alt="GitHub repository and contribution stats" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rafee-rawshony&theme=tokyonight" alt="Repository language breakdown" /></td>
+  </tr>
+</table>
+
+<br/>
+
 ## 📫 Let's Connect
 
 [Portfolio](https://rafeerawshony.dev) · [LinkedIn](https://www.linkedin.com/in/rafee-rawshony) · [Email](mailto:mdrafeerawshony@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01d5ce99591f771baa?mp_source=share) · [Fiverr](https://pro.fiverr.com/s/zArvmQK)
