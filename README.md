@@ -10,13 +10,18 @@ I turn ideas into real web products: design the interface, build the backend, an
 
 <br/>
 
-## 🛠️ Tools I Use
+<h2 align="center">⚡ Technologies I Use</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,c" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,django,tailwind" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,netlify,cloudflare,figma,vscode,pnpm" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python" alt="HTML, CSS, JavaScript, TypeScript, PHP, Python" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" alt="React, Next.js, Tailwind CSS, Redux" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql,postgres,supabase,firebase" alt="Node.js, Express, Laravel, MySQL, PostgreSQL, Supabase, Firebase" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vite,npm,pnpm" alt="Git, GitHub, VS Code, Postman, Vite, npm, pnpm" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,linux,windows" alt="Vercel, Netlify, Cloudflare, Linux, Windows" />
 </p>
 
 <br/>
